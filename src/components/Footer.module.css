@@ -1,0 +1,30 @@
+.footer {
+  padding: 16px 0 32px;
+  background: var(--forest);
+  color: var(--white);
+}
+
+.inner {
+  width: min(var(--max), 100% - 40px);
+  margin: 0 auto;
+}
+
+.brand {
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.legal {
+  margin-top: 8px;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 640px) {
+  .inner {
+    width: min(var(--max), 100% - 48px);
+  }
+
+  .footer {
+    padding: 16px 0 28px;
+  }
+}
